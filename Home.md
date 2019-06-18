@@ -1,6 +1,6 @@
 # **About**
 
-You are updating your confluence page content manually ? Then here is a solution to automate your stuff. "Confluence Page Updater" plug in is providing a feature to update your confluence page automatically when you commit and push your page on bitbucket repository.
+Are you still updating your confluence page content manually ? Then here is a solution to automate your stuff. "Confluence Page Updater" plug in is providing a feature to update your confluence page automatically when you commit and push your page on bitbucket repository.
 
 This plugin is summoned to give to repository administrator an opportunity to add following hooks without writing them in Java:
 
