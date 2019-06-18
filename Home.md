@@ -17,5 +17,4 @@ For updating specified page in specific space you need to add following structur
 
 * **spaceKey**(required)         : A space key which contains your page or to be create your page.
 * **title**(required)           : A page title to identify a page to be updated/created.
-* **parentPageTitle**(optional) : This is an optional parameter. If you page is a child of another page then this should be 
-                             pass. This is a title of **immediate parent** page under your child page contains.
+* **parentPageTitle**(optional) : Title of **Immediate Parent** page of your page.This is an optional parameter.
