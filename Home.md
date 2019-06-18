@@ -10,9 +10,9 @@ This plugin is summoned to give to repository administrator an opportunity to ad
 With "Confluence Page Updater" plugin, it is possible to use as hook and update your specified confluence page content. If page will not created then it will automatically create a page (under specified space with specified page title) with file data .
 
 For updating specified page in specific space you need to add following structure in starting of your file : 
-{	"spaceKey":<space_key>,
-	"title":<page_title>,
-	"parentPageTitle":<parent_page_title>}
+`{	"spaceKey":<space_key>,`
+	`"title":<page_title>,`
+	`"parentPageTitle":<parent_page_title>}`
 
 * spaceKey(required)         : A space key which contains your page or to be create your page.
 * title (required)           : A page title to identify a page to be updated/created.
