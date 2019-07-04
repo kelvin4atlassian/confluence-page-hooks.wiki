@@ -1,15 +1,15 @@
 # **About**
 
-Welcome and thanks for using our Confluence Page Updater!
+Welcome and thanks for using our Confluence Page Hooks!
 
-Are you still updating your confluence page content manually ? Then here is a solution to automate your stuff. "Confluence Page Updater" plug in is providing a feature to update your confluence page automatically when you commit and push your page on bitbucket repository.
+Are you still updating your confluence page content manually ? Then here is a solution to automate your stuff. "Confluence Page Hooks" plug in is providing a feature to update your confluence page automatically when you commit and push your page on bitbucket repository.
 
 This plugin is summoned to give to repository administrator an opportunity to add following hooks without writing them in Java:
 
 * Post Receive
 * Pre Receive
 
-Using "Confluence Page Updater" plugin, it is possible to use as hook and update your specific confluence page content. If page will not created then it will automatically create a new page behalf of you (under specified space with specified page title) with file data.
+Using "Confluence Page Hooks" plugin, it is possible to use as hook and update your specific confluence page content. If page will not created then it will automatically create a new page behalf of you (under specified space with specified page title) with file data.
 
 For updating specified page in specific space you need to add following structure in starting of your file :
  
