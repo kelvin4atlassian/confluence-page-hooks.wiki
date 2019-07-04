@@ -1,1 +1,1 @@
-In case of any query or suggestions, please feel free reach out to us on email : kelvin4atlassian@gmail.com 
+For any query or suggestions, We look forward to hearing from you on email : kelvin4atlassian@gmail.com 
