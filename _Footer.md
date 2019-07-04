@@ -1,1 +1,1 @@
-For any query or suggestions, We look forward to hearing from you on email : kelvin4atlassian@gmail.com 
+**For any query or suggestions, We look forward to hearing from you on email : kelvin4atlassian@gmail.com**
